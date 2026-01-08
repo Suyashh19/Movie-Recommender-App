@@ -8,7 +8,7 @@ The Movie Recommender App helps users discover new movies based on their current
 
 ## 🚀 Live Demo
 
-**[Insert your Streamlit Cloud Link Here]**
+**[https://movie-recommender-app-hk9zssrecgokfqokvtyv3b4hp.streamlit.app/](https://movie-recommender-app-hk9zssrecgokfqokvtyv3b4hp.streamlit.app/)**
 
 > *Note: If the app is sleeping, it may take a minute to wake up.*
 
